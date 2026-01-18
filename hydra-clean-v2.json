@@ -1,0 +1,32 @@
+{
+  "name": "Hydra Clean V2",
+  "description": "Fonte limpa com jogos gratuitos e open-source",
+  "version": "2.0.0",
+  "type": "source",
+  "sources": [
+    {
+      "id": "free-games",
+      "name": "Free & Open Games",
+      "items": [
+        {
+          "title": "0 A.D.",
+          "platform": "PC",
+          "link": "https://play0ad.com/download/",
+          "kind": "website"
+        },
+        {
+          "title": "OpenTTD",
+          "platform": "PC",
+          "link": "https://www.openttd.org/downloads/openttd-releases/latest",
+          "kind": "website"
+        },
+        {
+          "title": "SuperTuxKart",
+          "platform": "PC",
+          "link": "https://supertuxkart.net/Download",
+          "kind": "website"
+        }
+      ]
+    }
+  ]
+}
